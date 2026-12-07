@@ -1,0 +1,9 @@
+# Python build output, and the module's data when run alone.
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+data/

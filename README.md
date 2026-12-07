@@ -5,7 +5,7 @@ only: no `pip install`. It gives the agent three tools: `get_time`,
 `save_note` and `list_notes`. Change them into your own.
 
 It is also a template to copy: each part does one job, and adding a tool
-means adding one file and one line. Needs Python 3.9 or newer.
+means adding one file and one line. Needs Python 3.10 or newer.
 
 ## Quick start
 

@@ -86,7 +86,7 @@ How the parts fit:
    class Weather(Tool):
        name = "weather"
        description = "The weather in a city today."
-       input_schema = {"type": "object", "properties": {"city": {"type": "string"}},
+       input_schema = {"type": "object", "properties": {"city": {"type": "string", "description": "the city, like Helsinki"}},
                        "required": ["city"]}
        read_only = True
 
